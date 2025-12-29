@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Іспит - Дерев'янко Дмитро</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="title">Завантаження...</h1>
+            <p id="subtitle">Завантаження...</p>
+        </header>
+
+        <div class="controls">
+            <button id="sortBtn" class="btn">Сортувати за оцінкою (спадання)</button>
+            <label class="checkbox-label">
+                <input type="checkbox" id="onlyAvailable">
+                Показати лише доступні
+            </label>
+        </div>
+
+        <div class="info">
+            <p id="count">Показано: 0 елементів</p>
+        </div>
+
+        <div id="cards" class="cards-container">
+            <!-- Картки будуть тут -->
+        </div>
+
+        <div id="empty-message" class="empty-message" style="display: none;">
+            Немає результатів
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
